@@ -1,0 +1,15 @@
+{
+  "name": "global-notebook-plugin",
+  "version": "1.11.3",
+  "description": "Handwritten PDF notebooks inside Zotero collections",
+  "main": "bootstrap.js",
+  "scripts": {
+    "test": "node --check bootstrap.js"
+  },
+  "keywords": [],
+  "author": "Anton Chung Frantisak",
+  "type": "commonjs",
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
