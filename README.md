@@ -1,6 +1,6 @@
 # Zotero Extensions
 
-Two extensions for Zotero, the free program for collecting, reading and citing sources. Global Notebook keeps handwritten notebooks as PDF files in a Zotero library. Text Annotation Defaults sets the text tool of Zotero's PDF reader to black at 8 pt.
+Two extensions for Zotero, the free program for collecting, reading and citing sources. They are for people who write notes by hand on PDF pages in Zotero, or who add text to PDF files there.
 
 ## What It Does
 
@@ -8,7 +8,7 @@ Two extensions for Zotero, the free program for collecting, reading and citing s
   - A notebook is a Zotero item with a PDF of blank, lined, grid or dotted A4 pages. New notebooks go into the selected collection.
   - Pages can be added, duplicated, moved and deleted, and the annotations on them move with their pages.
   - A Scratch Paper is a separate PDF for loose notes, titled with the date and time it was made.
-  - Zotero sync can pause while a notebook is open. This setting is off by default.
+  - An option in Preferences turns off Zotero's automatic sync and file sync while a notebook is open, and turns them on again afterward. It is off by default.
 - **Text Annotation Defaults** (`text-annotation-defaults`) sets the text annotation tool to black at 8 pt whenever a PDF opens. The other annotation tools keep their settings.
 
 ## What You Need
@@ -43,7 +43,7 @@ Then, in Zotero, open Tools > Plugins and drag each `.xpi` file onto the Plugins
 
 ## Use
 
-Global Notebook adds two buttons to Zotero's main toolbar. The sheet of paper makes a new Scratch Paper, and the notebook opens a list of your notebooks and Scratch Papers. The Tools menu has the same commands: New Scratch Paper, Open Notebook, Choose Notebook, New Notebook in Selected Collection, Add Page After Current, and Preferences. Preferences asks for the number of pages of a new notebook, whether sync pauses while a notebook is open, and whether to ask for the number of pages each time. The paper style of new pages is chosen in the PDF reader while a notebook is open.
+Global Notebook adds two buttons to Zotero's main toolbar. The button with a sheet of paper makes a new Scratch Paper, and the button with a notebook opens a list of your notebooks and Scratch Papers. The Tools menu has the commands New Scratch Paper, Open Notebook, Choose Notebook, New Notebook in Selected Collection, Add Page After Current, and Preferences. Preferences sets the default number of pages of a new notebook, whether sync pauses while a notebook is open, and whether Global Notebook asks for the number of pages each time you make a notebook. The paper style of new pages is chosen in the PDF reader while a notebook is open.
 
 Text Annotation Defaults needs no steps. It works from the start of Zotero.
 
@@ -55,4 +55,4 @@ Text Annotation Defaults needs no steps. It works from the start of Zotero.
 
 ## Credits
 
-Global Notebook includes [pdf-lib](https://github.com/Hopding/pdf-lib) 1.17.1 by Andrew Dillon (MIT License) to create and change the PDF files. The licences of pdf-lib and of the packages inside it are in `global-notebook/vendor/pdf-lib.LICENSES.txt`.
+Global Notebook includes [pdf-lib](https://github.com/Hopding/pdf-lib) 1.17.1 by Andrew Dillon (MIT License) to create and change the PDF files. The licenses of pdf-lib and of the packages inside it are in `global-notebook/vendor/pdf-lib.LICENSES.txt`.
